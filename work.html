@@ -3,14 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- LABEL: "Work" is the neutral default. Researchers: rename to "Publications". Students: "Projects".
-     Change it in the nav link on all four pages, the <h1> below, and this <title>. -->
-<title>Work · Alex Morgan</title>
-<meta name="description" content="Papers, projects, posters and talks by Alex Morgan.">
+<title>Projects · Riley Nguyen</title>
+<meta name="description" content="Work projects, personal builds, and product case studies by Riley Nguyen.">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;600;700;800&family=IBM+Plex+Mono:wght@400;600&family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;600;700;800&family=IBM+Plex+Mono:wght@400;600&display=swap">
 <link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/site.css">
 <script src="js/theme.js"></script>
@@ -19,83 +17,107 @@
 <body>
 
 <nav class="nav" aria-label="Main">
-  <!-- EDIT: your name; links back to the home page -->
-  <a class="nav-name" href="index.html">Alex Morgan</a>
+  <a class="nav-name" href="index.html">Riley Nguyen</a>
   <a href="about.html">About</a>
+  <a href="work.html" aria-current="page">Projects</a>
   <a href="research.html">Research</a>
-  <a href="work.html" aria-current="page">Work</a>
 </nav>
 
 <main>
   <header class="page-head">
-    <h1>Work</h1>
+    <h1>Projects</h1>
     <hr class="short-rule">
-    <!-- EDIT: one line on how to read this page. Students: say what these projects were for (course, lab, thesis, side project). -->
-    <p>Papers, projects, posters and talks — the things I've made and presented.</p>
+    <p>Work delivery, personal builds, and product case studies — focused on project management, workflow automation, and practical systems.</p>
   </header>
 
-  <section class="section flush-top" aria-label="Work list">
+  <section class="section flush-top" aria-label="Projects list">
     <div class="wrap">
 
-      <!-- Filters: each button's data-filter matches an entry's data-type. Delete buttons you don't need (e.g. Papers, if you have none yet). -->
       <div class="filters" role="group" aria-label="Filter by type">
         <button type="button" class="filter" data-filter="all" aria-pressed="true">All</button>
-        <button type="button" class="filter" data-filter="paper" aria-pressed="false">Papers</button>
-        <button type="button" class="filter" data-filter="project" aria-pressed="false">Projects</button>
-        <button type="button" class="filter" data-filter="poster" aria-pressed="false">Posters</button>
-        <button type="button" class="filter" data-filter="talk" aria-pressed="false">Talks</button>
+        <button type="button" class="filter" data-filter="work" aria-pressed="false">Work</button>
+        <button type="button" class="filter" data-filter="personal" aria-pressed="false">Personal</button>
+        <button type="button" class="filter" data-filter="case-study" aria-pressed="false">Case Study</button>
       </div>
 
-      <!-- One .year-group per year; one .entry per item. Only the title is required: drop the authors line,
-           the description, the tags or any link you don't have. The first line ("Journal · Name") is the type and venue.
-           Papers/preprints use data-type="paper"; theses and course/lab/personal work use "project". -->
       <section class="year-group" aria-labelledby="y2025">
-        <h2 class="year" id="y2025">2025</h2>
-        <article class="entry" data-type="paper">
-          <p class="when">Journal · Journal Name, 12(3): 456–478</p>
-          <h3><a href="https://doi.org/">Title of your most recent paper goes here</a></h3>
-          <p class="authors"><strong>A. Morgan</strong>, B. Collaborator, C. Collaborator</p>
-          <div class="links"><a href="https://doi.org/">DOI</a><a href="files/placeholder.pdf">PDF</a><a href="https://github.com/">Code</a></div>
+        <h2 class="year" id="y2025">Work · 2025 – Present</h2>
+
+        <article class="entry" data-type="work">
+          <p class="when">Work · NetApp Instaclustr · Automation</p>
+          <h3>Work Theme Reporting &amp; AI Ticket Classification</h3>
+          <p>Led the TechOps Work Theme reporting project: wrote the design, defined ten work categories on OPS tickets, and built a Cursor AI agent that reads each ticket and writes the category to Jira after human review, replacing manual sorting.</p>
+          <div class="tags"><span class="tag">Project Management</span><span class="tag">Cursor AI Agent</span><span class="tag">Jira</span></div>
         </article>
-        <article class="entry" data-type="project">
-          <p class="when">Project · Course, lab or personal</p>
-          <h3><a href="https://github.com/">Name of a project you built or ran</a></h3>
-          <p>One or two sentences: what problem it tackled, what you did, what came out of it.</p>
-          <div class="tags"><span class="tag">Tool</span><span class="tag">Method</span><span class="tag">Language</span></div>
-          <div class="links"><a href="files/placeholder.pdf">Report</a><a href="https://github.com/">Code</a><a href="https://example.com/">Demo</a></div>
+
+        <article class="entry" data-type="work">
+          <p class="when">Work · NetApp Instaclustr · Reporting</p>
+          <h3>12-Report TechOps Backlog Dashboard</h3>
+          <p>Delivered a 12-report eazyBI backlog dashboard for TechOps managers in two phases against a written specification, validating figures against check totals and catching a scope conflict between a planned weekly PDF email and live data.</p>
+          <div class="tags"><span class="tag">Phased Delivery</span><span class="tag">eazyBI</span><span class="tag">Data Validation</span></div>
+        </article>
+
+        <article class="entry" data-type="work">
+          <p class="when">Work · NetApp Instaclustr · Process</p>
+          <h3>Post-Incident Review (PIR) Redesign &amp; Customer Tracking</h3>
+          <p>Redesigned the PIR process across 80+ developers and led customer-facing PIR tracking across Dev and TechOps: authored the approved design document, added three Jira fields with conditional validation, backfilled 12 months of closed PIRs, built eazyBI reports, and delivered training.</p>
+          <div class="tags"><span class="tag">Process Redesign</span><span class="tag">Jira Admin</span><span class="tag">Training</span></div>
+        </article>
+
+        <article class="entry" data-type="work">
+          <p class="when">Work · NetApp Instaclustr · Automation</p>
+          <h3>Weekly Status Report Archiving &amp; Burn-Up Automation</h3>
+          <p>Built a scheduled Power Automate flow that archives and renames weekly status reports via the SharePoint REST API with failure alerts and a Confluence runbook, plus a Smartsheet-to-Excel automation for weekly and quarterly burn-up charts.</p>
+          <div class="tags"><span class="tag">Power Automate</span><span class="tag">SharePoint REST API</span><span class="tag">Smartsheet</span></div>
+        </article>
+
+        <article class="entry" data-type="work">
+          <p class="when">Work · NetApp Instaclustr · Governance</p>
+          <h3>Organisation-Wide Design Documentation Audit &amp; Restructure</h3>
+          <p>Audited and restructured approximately 4,500 design documents across 16 team folders, building an automation that cut manual handling roughly in half and publishing a standardised artefact management process.</p>
+          <div class="tags"><span class="tag">Automation</span><span class="tag">Governance</span><span class="tag">Documentation</span></div>
+        </article>
+
+        <article class="entry" data-type="work">
+          <p class="when">Work · NetApp Instaclustr · Reporting</p>
+          <h3>Backlog Health Data Integrity &amp; DORA Metrics Analysis</h3>
+          <p>Diagnosed and corrected a backlog health dashboard flaw where reopened tickets were miscounted as resolved for 14 team leads and Directors, and quantified a DORA metrics scope change (deployment frequency 6.8 to 9.4/day; change failure rate 1.5% to 1.05%) so before-and-after comparisons were read accurately.</p>
+          <div class="tags"><span class="tag">DORA Metrics</span><span class="tag">Data Integrity</span><span class="tag">Stakeholder Reporting</span></div>
+        </article>
+
+        <article class="entry" data-type="work">
+          <p class="when">Work · NetApp Instaclustr · Process</p>
+          <h3>Standardised Scope Change Workflow &amp; Confluence Templates</h3>
+          <p>Designed and rolled out a standardised scope change workflow (templates, validation rules, reporting dashboards) across 14 engineering teams, and standardised Confluence documentation templates organisation-wide, cutting reporting preparation time by ~80%.</p>
+          <div class="tags"><span class="tag">Confluence</span><span class="tag">Jira Workflows</span><span class="tag">Change Management</span></div>
         </article>
       </section>
 
-      <section class="year-group" aria-labelledby="y2024">
-        <h2 class="year" id="y2024">2024</h2>
-        <article class="entry" data-type="project">
-          <p class="when">Thesis · University name</p>
-          <h3><a href="files/placeholder.pdf">Title of your thesis or capstone</a></h3>
-          <p class="authors">Supervised by Prof. Name</p>
-          <p>One-sentence summary of the question and the main result.</p>
-          <div class="links"><a href="files/placeholder.pdf">PDF</a></div>
-        </article>
-        <article class="entry" data-type="poster">
-          <p class="when">Poster · Conference or symposium name, City</p>
-          <h3>Title of a poster you presented</h3>
-          <p class="authors"><strong>A. Morgan</strong>, B. Collaborator</p>
-          <div class="links"><a href="files/placeholder.pdf">PDF</a></div>
-        </article>
-      </section>
+      <section class="year-group" aria-labelledby="y-personal">
+        <h2 class="year" id="y-personal">Personal &amp; Product</h2>
 
-      <section class="year-group" aria-labelledby="y2023">
-        <h2 class="year" id="y2023">2023</h2>
-        <article class="entry" data-type="paper">
-          <p class="when">Preprint · arXiv / bioRxiv / SSRN</p>
-          <h3><a href="https://arxiv.org/">Title of a preprint you want people to read</a></h3>
-          <p class="authors"><strong>A. Morgan</strong>, C. Collaborator</p>
-          <div class="links"><a href="https://arxiv.org/">Preprint</a></div>
+        <article class="entry" data-type="personal">
+          <p class="when">Personal Project · 3 Weeks · 2026</p>
+          <h3><a href="https://app.notion.com/p/Opportunitree-Turning-scattered-experiences-into-job-ready-stories-2fa6c319f910800e95e1ce9428ac4593?source=copy_link" rel="noopener">Opportunitree: Turning scattered experiences into job-ready stories</a></h3>
+          <p>Conducted 14 user interviews and a competitor analysis (LinkedIn, Seek, Sprout, Glassdoor) to design a persona-based CV generation system for international students and early-career candidates. Mapped the job journey, defined the JTBD, designed the ERD data model, and built a working prototype.</p>
+          <div class="tags"><span class="tag">Product Discovery</span><span class="tag">JTBD</span><span class="tag">System Design</span><span class="tag">Wireframes</span></div>
+          <div class="links"><a href="https://youtu.be/BzzQjbtRKck" rel="noopener">Prototype demo</a><a href="https://www.figma.com/board/dzmmPGto6bNu0DTnXcFWcz/Opportunitree?node-id=0-1&amp;t=EsVhVhnkKA4qjVs0-1" rel="noopener">FigJam</a><a href="https://coda.io/d/Final-project-Team-1_dfqNBOm-GHG" rel="noopener">Coda</a><a href="https://app.notion.com/p/Opportunitree-Turning-scattered-experiences-into-job-ready-stories-2fa6c319f910800e95e1ce9428ac4593?source=copy_link" rel="noopener">Write-up</a></div>
         </article>
-        <article class="entry" data-type="talk">
-          <p class="when">Talk · Event name, City</p>
-          <h3>Title of a talk or lightning talk</h3>
-          <p class="authors"><strong>A. Morgan</strong></p>
-          <div class="links"><a href="files/placeholder.pdf">Slides</a></div>
+
+        <article class="entry" data-type="personal">
+          <p class="when">Personal Project · 1 Semester · 2026</p>
+          <h3><a href="https://app.notion.com/p/GlowUP-Beauty-Cosmetic-Retail-E-Commerce-Platform-2db6c319f91081c69cf7e64bbb7fbe39?source=copy_link" rel="noopener">GlowUP Beauty — Cosmetic Retail E-Commerce Platform</a></h3>
+          <p>Designed a multi-vendor, omni-channel beauty retail platform balancing a simple customer experience with coordinated backend workflows across vendors, warehouses, delivery partners, and support. Authored a Software Requirements Specification (SRS) with Must/Should/Could prioritisation, exception use cases, and a clickable prototype.</p>
+          <div class="tags"><span class="tag">Product Design</span><span class="tag">SRS</span><span class="tag">UI/UX</span><span class="tag">Workflow</span></div>
+          <div class="links"><a href="https://drive.google.com/file/d/1-JLExgwyf484hG8ATqsjirmVc6PKgNTV/view?usp=sharing" rel="noopener">SRS</a><a href="https://www.canva.com/design/DAGh3UrU17A/ePqsJpISBtmhND4cosRbTA/edit?utm_content=DAGh3UrU17A&amp;utm_campaign=designshare&amp;utm_medium=link2&amp;utm_source=sharebutton" rel="noopener">System Flow</a><a href="https://app.notion.com/p/GlowUP-Beauty-Cosmetic-Retail-E-Commerce-Platform-2db6c319f91081c69cf7e64bbb7fbe39?source=copy_link" rel="noopener">Write-up</a></div>
+        </article>
+
+        <article class="entry" data-type="case-study">
+          <p class="when">Product Teardown · 2026</p>
+          <h3><a href="files/tidal-case-study.pdf">Case Study: Tidal's Playlist Playback — A Small Friction with a Big Signal</a></h3>
+          <p>Analysed why Tidal resets shuffled playlists on car Bluetooth (AVRCP) disconnects, why the friction is invisible in standard engagement metrics, and the engineering trade-offs behind persisting session state with a lightweight "Continue where you left off?" prompt.</p>
+          <div class="tags"><span class="tag">Product Teardown</span><span class="tag">Prioritisation</span><span class="tag">Problem Framing</span><span class="tag">System Thinking</span></div>
+          <div class="links"><a href="files/tidal-case-study.pdf">PDF</a><a href="https://app.notion.com/p/Case-Study-Tidal-s-Playlist-Playback-A-Small-Friction-with-a-Big-Signal-3246c319f91081d3a2f7d95495a01b4f?source=copy_link" rel="noopener">Notion</a></div>
         </article>
       </section>
 
@@ -104,7 +126,7 @@
 </main>
 
 <footer class="foot">
-  <a href="index.html">© 2026 Alex Morgan</a>
+  <a href="index.html">© 2026 Riley Nguyen</a>
   <button type="button" class="toggle" data-theme-toggle aria-pressed="false"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 1.5a6.5 6.5 0 0 0 0 13z" fill="currentColor"/></svg><span data-theme-label>Dark</span></button>
   <a href="https://github.com/tuannguyen8390/sciencefolio" rel="noopener">Built with Sciencefolio</a>
 </footer>
